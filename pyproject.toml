@@ -1,0 +1,9 @@
+[project]
+name = "projectbagus-alarm-dashboard"
+version = "0.1.0"
+description = "Streamlit MQTT dashboard for the ESP32 alarm prototype"
+requires-python = ">=3.10"
+dependencies = [
+    "paho-mqtt>=2.1,<3",
+    "streamlit>=1.41,<2",
+]
